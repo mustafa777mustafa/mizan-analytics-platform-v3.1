@@ -1,0 +1,85 @@
+mizan-stage-a-seaweedfs  | I1128 16:44:04.736612 master.go:517 current: seaweedfs:9333 peers:
+mizan-stage-a-seaweedfs  | I1128 16:44:04.736756 file_util.go:29 Folder /data Permission: -rwxr-xr-x
+mizan-stage-a-seaweedfs  | I1128 16:44:04.737760 master.go:517 current: seaweedfs:9333 peers:
+mizan-stage-a-seaweedfs  | I1128 16:44:04.737812 file_util.go:29 Folder /data Permission: -rwxr-xr-x
+mizan-stage-a-seaweedfs  | I1128 16:44:04.738442 master_server.go:221 Volume Size Limit is 1024 MB
+mizan-stage-a-seaweedfs  | I1128 16:44:04.739120 master.go:241 Start Seaweed Master 30GB 4.55 a98c9e271 at seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:44:04.747974 raft_server.go:166 Starting RaftServer with seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:44:04.748303 volume_grpc_client_to_master.go:145 checkWithMaster seaweedfs:9333: get master seaweedfs:9333 configuration: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 172.19.0.2:19333: connect: connection refused"
+mizan-stage-a-seaweedfs  | I1128 16:44:04.750864 raft_server.go:253 current cluster leader: 
+mizan-stage-a-seaweedfs  | I1128 16:44:04.750930 master_server.go:352 [seaweedfs:9333.19333]  - is the leader.
+mizan-stage-a-seaweedfs  | I1128 16:44:04.752411 master.go:323 Start Seaweed Master 30GB 4.55 a98c9e271 grpc server at seaweedfs:19333
+mizan-stage-a-seaweedfs  | I1128 16:44:04.752664 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-master-grpc-19333.sock
+mizan-stage-a-seaweedfs  | I1128 16:44:04.752780 master.go:344 bootstrap check in 1.760584873s (peer index 0 of 1)
+mizan-stage-a-seaweedfs  | I1128 16:44:04.755266 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:44:05.739365 filer.go:433 Initialized credential manager: filer_etc
+mizan-stage-a-seaweedfs  | W1128 16:44:05.741509 filer_server.go:303 skipping default store dir in /data/filerldb2
+mizan-stage-a-seaweedfs  | I1128 16:44:05.742158 filer_server.go:309 max_file_name_length 255
+mizan-stage-a-seaweedfs  | I1128 16:44:05.756145 masterclient.go:794 .master masterClient reconnection attempt #1
+mizan-stage-a-seaweedfs  | I1128 16:44:05.759135 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:44:05.776698 leveldb2_store.go:95 filer store leveldb2 dir: /data/filerldb2
+mizan-stage-a-seaweedfs  | I1128 16:44:05.776778 file_util.go:29 Folder /data/filerldb2 Permission: -rwxr-xr-x
+mizan-stage-a-seaweedfs  | I1128 16:44:05.845936 filer.go:445 create filer.store.id to 879593047
+mizan-stage-a-seaweedfs  | I1128 16:44:05.846042 configuration.go:29 configured filer store to leveldb2
+mizan-stage-a-seaweedfs  | I1128 16:44:05.846590 filer_server_tus_session.go:637 TUS session cleanup started with interval 1h0m0s
+mizan-stage-a-seaweedfs  | I1128 16:44:05.848656 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:05.848708 filer_server.go:408 seaweedfs:8888 bootstrap from peers []
+mizan-stage-a-seaweedfs  | I1128 16:44:05.848769 filer.go:283 seaweedfs:8888 aggregate from peers []
+mizan-stage-a-seaweedfs  | I1128 16:44:05.849367 filer_notification_webhooks.go:106 apply 0 webhook targets from /etc/seaweedfs/notification_webhooks.json
+mizan-stage-a-seaweedfs  | I1128 16:44:05.849459 filer.go:517 Start Seaweed Filer 30GB 4.55 a98c9e271 at seaweedfs:8888
+mizan-stage-a-seaweedfs  | I1128 16:44:05.849487 meta_aggregator.go:542 loopSubscribeToOneFiler read seaweedfs:8888 start from 2026-11-28 16:43:05.848681703 +0000 UTC 1795884185848681703
+mizan-stage-a-seaweedfs  | I1128 16:44:05.851182 meta_aggregator.go:558 subscribing remote seaweedfs:8888 meta change: connecting to peer filer seaweedfs:8888: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 172.19.0.2:18888: connect: connection refused"
+mizan-stage-a-seaweedfs  | W1128 16:44:05.852275 filer.go:551 IAM gRPC service on filer is UNAUTHENTICATED: anyone who can reach this port can create users and policies, and its OIDC provider and role RPCs are refused; set jwt.filer_signing.key in security.toml to require an admin Bearer token
+mizan-stage-a-seaweedfs  | I1128 16:44:05.852474 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-filer-grpc-18888.sock
+mizan-stage-a-seaweedfs  | I1128 16:44:05.853707 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:06.513490 masterclient.go:827 No existing leader found!
+mizan-stage-a-seaweedfs  | I1128 16:44:06.513570 raft_server.go:333 Initializing new cluster
+mizan-stage-a-seaweedfs  | I1128 16:44:06.513738 master_server.go:317 leader change event:  => seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.513809 master_server.go:320 [seaweedfs:9333.19333] seaweedfs:9333.19333 becomes leader.
+mizan-stage-a-seaweedfs  | I1128 16:44:06.525383 cluster_commands.go:54 TopologyId generated and applied on leader: 33f0e10a-37a8-427d-bf48-488243257aae
+mizan-stage-a-seaweedfs  | I1128 16:44:06.527875 raft_common.go:66 TopologyId generated: 33f0e10a-37a8-427d-bf48-488243257aae
+mizan-stage-a-seaweedfs  | I1128 16:44:06.531828 master_server.go:420 snapshot taken to persist TopologyId 33f0e10a-37a8-427d-bf48-488243257aae
+mizan-stage-a-seaweedfs  | I1128 16:44:06.543221 disk.go:129 disk status: dir:"/data"  all:117515096064  used:115396235264  free:2118860800  percent_free:1.8030541  percent_used:98.196945
+mizan-stage-a-seaweedfs  | I1128 16:44:06.545413 volume_grpc_client_to_master.go:154 Volume server start with seed master nodes: [seaweedfs:9333]
+mizan-stage-a-seaweedfs  | I1128 16:44:06.546938 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.547794 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-volume-grpc-18080.sock
+mizan-stage-a-seaweedfs  | I1128 16:44:06.547838 volume.go:702 Start Seaweed volume server 30GB 4.55 a98c9e271 at seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:44:06.548331 node.go:559 topo adds child DefaultDataCenter
+mizan-stage-a-seaweedfs  | I1128 16:44:06.548448 node.go:559 topo:DefaultDataCenter adds child DefaultRack
+mizan-stage-a-seaweedfs  | I1128 16:44:06.548509 node.go:559 topo:DefaultDataCenter:DefaultRack adds child seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:44:06.548540 node.go:559 topo:DefaultDataCenter:DefaultRack:seaweedfs:8080 adds child 
+mizan-stage-a-seaweedfs  | I1128 16:44:06.548565 master_grpc_server.go:316 added volume server 0: seaweedfs:8080 (id=seaweedfs:8080, ip=seaweedfs:8080) [e9a6d6e9-8251-4a61-9286-7fdc59920a51]
+mizan-stage-a-seaweedfs  | I1128 16:44:06.548612 master_grpc_server.go:78 found new uuid:seaweedfs:8080 [e9a6d6e9-8251-4a61-9286-7fdc59920a51] , map[seaweedfs:8080:[e9a6d6e9-8251-4a61-9286-7fdc59920a51]]
+mizan-stage-a-seaweedfs  | I1128 16:44:06.552127 disk.go:120 disk status: dir:"/data"  all:117515096064  used:115396243456  free:2118852608  percent_free:1.8030472  percent_used:98.19695
+mizan-stage-a-seaweedfs  | I1128 16:44:06.742080 s3.go:341 S3 read filer buckets dir: /buckets
+mizan-stage-a-seaweedfs  | I1128 16:44:06.742111 s3.go:342 S3 read filer maxMB: 4
+mizan-stage-a-seaweedfs  | I1128 16:44:06.742125 s3.go:344 S3 read master addresses for discovery: [seaweedfs:9333]
+mizan-stage-a-seaweedfs  | I1128 16:44:06.742146 s3.go:352 connected to filers [seaweedfs:8888]
+mizan-stage-a-seaweedfs  | I1128 16:44:06.742184 s3.go:374 Starting S3 API Server with standard IAM
+mizan-stage-a-seaweedfs  | I1128 16:44:06.742363 auth_credentials.go:337 S3 signature verification will try external host "127.0.0.1:18333" (from "http://127.0.0.1:18333") first
+mizan-stage-a-seaweedfs  | I1128 16:44:06.755840 filer_client.go:206 FilerClient: started filer discovery for group '' (refresh interval: 5m0s)
+mizan-stage-a-seaweedfs  | W1128 16:44:06.755991 s3_sse_s3.go:825 SSE-S3 KeyManager: neither s3.sse.kek.passphrase nor WEED_S3_SSE_KEK_PASSPHRASE is set; the KEK will be stored on the filer in plaintext. Set one to enable encrypted-at-rest KEK storage.
+mizan-stage-a-seaweedfs  | I1128 16:44:06.756661 s3_sse_s3.go:547 SSE-S3 KeyManager: No KEK configured. SSE-S3 encryption is disabled. Set s3.sse.kek or s3.sse.key in security.toml to enable it.
+mizan-stage-a-seaweedfs  | E1128 16:44:06.757656 s3api_server.go:440 Failed to load IAM configuration: no signing key found for STS service; please provide 'signingKey' in IAM config, configure 'jwt.filer_signing.key' in security.toml, or ensure SSE-S3 is initialized
+mizan-stage-a-seaweedfs  | I1128 16:44:06.770440 masterclient.go:794 .master masterClient reconnection attempt #2
+mizan-stage-a-seaweedfs  | I1128 16:44:06.772956 filer_grpc_server_sub_meta.go:1852 + local listener s3@@ clientId -1668765302 clientEpoch 2
+mizan-stage-a-seaweedfs  | I1128 16:44:06.772985 filer_grpc_server_sub_meta.go:1243  + s3@@ local subscribe /etc/ from {Time:2026-11-28 16:44:06.74221742 +0000 UTC Offset:-7 IsOffsetBased:false} clientId:-1668765302
+mizan-stage-a-seaweedfs  | I1128 16:44:06.773233 master_grpc_server.go:776 + client .s3@seaweedfs:18333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.773549 master_grpc_server.go:776 + client .master@seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.774121 masterclient.go:468 + s3@seaweedfs:18333 noticed .s3 seaweedfs:18333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.774160 masterclient.go:468 + s3@seaweedfs:18333 noticed .master seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.774588 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-s3-grpc-18333.sock
+mizan-stage-a-seaweedfs  | I1128 16:44:06.774641 s3.go:593 Start Seaweed S3 API Server 30GB 4.55 a98c9e271 at http port 8333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.774819 masterclient.go:468 + master@seaweedfs:9333 noticed .master seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:44:06.776635 s3api_bucket_owner_index.go:277 bucket owner index ready
+mizan-stage-a-seaweedfs  | I1128 16:44:06.856117 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:06.925969 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:07.585302 meta_aggregator.go:542 loopSubscribeToOneFiler read seaweedfs:8888 start from 2026-11-28 16:43:05.848681703 +0000 UTC 1795884185848681703
+mizan-stage-a-seaweedfs  | I1128 16:44:07.586208 meta_aggregator.go:728 subscribing remote seaweedfs:8888 meta change: 2026-11-28 16:43:05.848681703 +0000 UTC, clientId:13551937
+mizan-stage-a-seaweedfs  | I1128 16:44:07.588494 filer_grpc_server_sub_meta.go:1852 + local listener filer:seaweedfs:8888.18888@@ clientId -13551937 clientEpoch 1
+mizan-stage-a-seaweedfs  | I1128 16:44:07.588536 filer_grpc_server_sub_meta.go:1243  + filer:seaweedfs:8888.18888@@ local subscribe / from {Time:2026-11-28 16:43:05.848681703 +0000 UTC Offset:-7 IsOffsetBased:false} clientId:-13551937
+mizan-stage-a-seaweedfs  | I1128 16:44:07.857182 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:08.858833 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:09.860262 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:09.861330 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:44:09.861397 filer_server.go:644 seaweedfs:8888 embedded master minted a fresh topology id; shortening the empty-scan confirm

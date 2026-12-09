@@ -1,0 +1,323 @@
+mizan-stage-a-seaweedfs  | I1128 16:56:19.668864 lock_ring_manager.go:158 LockRing: broadcasting ring update for group "" version 1795884979668808708: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:56:19.669197 masterclient.go:483 LockRing: s3@seaweedfs:18333 received ring update v1795884979668808708: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:56:19.669290 masterclient.go:483 LockRing: filer@seaweedfs:8888 received ring update v1795884979668808708: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:56:19.669315 filer.go:305 LockRing: applying master ring update v1795884979668808708: [seaweedfs:8888]
+mizan-stage-a-seaweedfs  | I1128 16:56:48.785229 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/_readiness_probe_9f91cbf6fcb140539758d9452ee28a1b.txt
+mizan-stage-a-seaweedfs  | I1128 16:56:49.669733 lock_ring_manager.go:158 LockRing: broadcasting ring update for group "" version 1795885009669639609: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:56:49.670096 masterclient.go:483 LockRing: s3@seaweedfs:18333 received ring update v1795885009669639609: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:56:49.670194 masterclient.go:483 LockRing: filer@seaweedfs:8888 received ring update v1795885009669639609: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:56:49.670219 filer.go:305 LockRing: applying master ring update v1795885009669639609: [seaweedfs:8888]
+mizan-stage-a-seaweedfs  | I1128 16:56:54.308605 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/projects/proj-01/datasets/ds-del-91d9aab8/v1/a.csv
+mizan-stage-a-seaweedfs  | I1128 16:56:54.320146 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/projects/proj-01/datasets/ds-del-91d9aab8/v1/a.csv
+mizan-stage-a-seaweedfs  | I1128 16:56:54.330250 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/projects/proj-01/datasets/ds-del-91d9aab8/v99/does-not-exist.csv
+mizan-stage-a-seaweedfs  | I1128 16:56:54.752860 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/projects/proj-arc/datasets/ds-a51769f9/versions/1/data.csv
+mizan-stage-a-seaweedfs  | E1128 16:56:55.447507 s3api_embedded_iam.go:363 IAM Response IAM write operations are disabled on this server
+mizan-stage-a-seaweedfs  | I1128 16:56:55.912246 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/projects/p-mp/datasets/d-mp/v1/ec91f10e-8d7a-45a8-82e8-b5129eacfa20.bin
+mizan-stage-a-seaweedfs  | I1128 16:56:56.071307 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/projects/p-persist/datasets/d-persist/v1/gone-6aa9bd96-39e5-4a08-8c5c-dc0601f436af.csv
+mizan-stage-a-seaweedfs  | I1128 16:56:56.363610 shutdown.go:15 Gracefully stopping gRPC server
+mizan-stage-a-seaweedfs  | I1128 16:56:56.363881 shutdown.go:23 gRPC server stopped gracefully
+mizan-stage-a-seaweedfs  | I1128 16:56:56.363965 volume.go:515 volume server has been killed
+mizan-stage-a-seaweedfs  | I1128 16:56:56.363999 volume_server.go:202 Stopping volume server...
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364579 data_node.go:159 Deleting volume id: 10
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364610 data_node.go:159 Deleting volume id: 15
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364620 data_node.go:159 Deleting volume id: 6
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364628 data_node.go:159 Deleting volume id: 8
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364634 data_node.go:159 Deleting volume id: 3
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364641 data_node.go:159 Deleting volume id: 4
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364647 data_node.go:159 Deleting volume id: 7
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364653 data_node.go:159 Deleting volume id: 9
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364659 data_node.go:159 Deleting volume id: 2
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364665 data_node.go:159 Deleting volume id: 14
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364673 data_node.go:159 Deleting volume id: 11
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364679 data_node.go:159 Deleting volume id: 5
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364685 data_node.go:159 Deleting volume id: 1
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364692 data_node.go:159 Deleting volume id: 13
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364698 data_node.go:159 Deleting volume id: 12
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364710 topology.go:1124 removing volume info: Id:10, Size:96, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:1, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884831 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364755 volume_layout.go:1194 Volume 10 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364767 volume_layout.go:477 volume 10 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364780 topology.go:1124 removing volume info: Id:15, Size:8, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:0, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884548 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364799 volume_layout.go:1194 Volume 15 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364810 volume_layout.go:477 volume 15 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364819 topology.go:1124 removing volume info: Id:6, Size:472, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:5, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795885010 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364858 volume_layout.go:1194 Volume 6 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364871 volume_layout.go:477 volume 6 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364879 topology.go:1124 removing volume info: Id:8, Size:48280, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:11, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795885008 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364892 volume_layout.go:1194 Volume 8 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364917 volume_layout.go:477 volume 8 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364924 topology.go:1124 removing volume info: Id:3, Size:552, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:6, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795885009 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364936 volume_layout.go:1194 Volume 3 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364944 volume_layout.go:477 volume 3 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364951 topology.go:1124 removing volume info: Id:4, Size:6128, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:2, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884833 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364963 volume_layout.go:1194 Volume 4 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364970 volume_layout.go:477 volume 4 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.364977 topology.go:1124 removing volume info: Id:7, Size:560, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:5, DeleteCount:1, DeletedByteCount:80, ReadOnly:false, ModifiedAtSecond:1795884833 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365001 volume_layout.go:1194 Volume 7 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365009 volume_layout.go:477 volume 7 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365017 topology.go:1124 removing volume info: Id:9, Size:8, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:0, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884548 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365029 volume_layout.go:1194 Volume 9 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365039 volume_layout.go:477 volume 9 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365046 topology.go:1124 removing volume info: Id:2, Size:792, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:9, DeleteCount:1, DeletedByteCount:80, ReadOnly:false, ModifiedAtSecond:1795884873 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365058 volume_layout.go:1194 Volume 2 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365067 volume_layout.go:477 volume 2 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365074 topology.go:1124 removing volume info: Id:14, Size:8, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:0, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884548 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365086 volume_layout.go:1194 Volume 14 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365094 volume_layout.go:477 volume 14 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365101 topology.go:1124 removing volume info: Id:11, Size:96, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:1, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884831 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365113 volume_layout.go:1194 Volume 11 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365121 volume_layout.go:477 volume 11 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365129 topology.go:1124 removing volume info: Id:5, Size:6904, ReplicaPlacement:000, Collection:mizan-stagea-datasets, Version:3, Ttl:, FileCount:10, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795885009 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365154 volume_layout.go:1194 Volume 5 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365162 volume_layout.go:477 volume 5 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365178 topology.go:1124 removing volume info: Id:1, Size:7552, ReplicaPlacement:000, Collection:, Version:3, Ttl:, FileCount:5, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884906 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365191 volume_layout.go:1194 Volume 1 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365200 volume_layout.go:477 volume 1 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365209 topology.go:1124 removing volume info: Id:13, Size:8, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:0, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884548 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365230 volume_layout.go:1194 Volume 13 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365248 volume_layout.go:477 volume 13 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365255 topology.go:1124 removing volume info: Id:12, Size:96, ReplicaPlacement:000, Collection:mizan-stagea-tenant-b, Version:3, Ttl:, FileCount:1, DeleteCount:0, DeletedByteCount:0, ReadOnly:false, ModifiedAtSecond:1795884548 from seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365268 volume_layout.go:1194 Volume 12 becomes unwritable
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365277 volume_layout.go:477 volume 12 does not have enough copies
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365362 node.go:580 topo:DefaultDataCenter:DefaultRack removes seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365383 master_grpc_server.go:229 unregister disconnected volume server seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:56:56.365395 master_grpc_server.go:87 remove volume server seaweedfs:8080, online volume server: map[]
+mizan-stage-a-seaweedfs  | I1128 16:56:56.373358 volume.go:520 stop send heartbeat and wait 10 seconds until shutdown ...
+mizan-stage-a-seaweedfs  | I1128 16:56:57.061437 filer_deletion.go:540 failed to delete 1/1 files (1 retryable, 0 permanent): 4,4a6e287b90: no deletion result from volume server (will retry)
+mizan-stage-a-seaweedfs  | I1128 16:57:06.369446 master_grpc_server_volume.go:224 volume grow &{Option:{"replication":{},"ttl":{"Count":0,"Unit":0},"version":3} Count:0 Force:false Reason:grpc assign}
+mizan-stage-a-seaweedfs  | I1128 16:57:06.369682 node.go:225 topo failed to pick 1 from  0 node candidates
+mizan-stage-a-seaweedfs  | I1128 16:57:06.369732 volume_growth.go:181 create 7 volume, created 0: Not enough data nodes found!
+mizan-stage-a-seaweedfs  | I1128 16:57:06.374287 volume.go:588 graceful stop cluster http server ... 
+mizan-stage-a-seaweedfs  | I1128 16:57:06.375037 volume.go:593 graceful stop gRPC ...
+mizan-stage-a-seaweedfs  | I1128 16:57:06.376058 volume_server.go:212 Shutting down volume server...
+mizan-stage-a-seaweedfs  | I1128 16:57:06.378849 volume_server.go:214 Shut down successfully!
+mizan-stage-a-seaweedfs  | I1128 16:57:06.379611 master_grpc_server.go:791 - client .filer@seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:06.379742 master_client.go:27 the cluster has 1 filer
+mizan-stage-a-seaweedfs  | I1128 16:57:06.379858 masterclient.go:470 - s3@seaweedfs:18333 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:06.379893 masterclient.go:470 - master@seaweedfs:9333 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:07.683296 master.go:517 current: seaweedfs:9333 peers:
+mizan-stage-a-seaweedfs  | I1128 16:57:07.683385 file_util.go:29 Folder /data Permission: -rwxr-xr-x
+mizan-stage-a-seaweedfs  | I1128 16:57:07.684005 master.go:517 current: seaweedfs:9333 peers:
+mizan-stage-a-seaweedfs  | I1128 16:57:07.684038 file_util.go:29 Folder /data Permission: -rwxr-xr-x
+mizan-stage-a-seaweedfs  | I1128 16:57:07.684454 master_server.go:221 Volume Size Limit is 64 MB
+mizan-stage-a-seaweedfs  | I1128 16:57:07.684861 master.go:241 Start Seaweed Master 30GB 4.55 a98c9e271 at seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:07.686835 volume_grpc_client_to_master.go:145 checkWithMaster seaweedfs:9333: get master seaweedfs:9333 configuration: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 172.19.0.2:19333: connect: connection refused"
+mizan-stage-a-seaweedfs  | I1128 16:57:07.686859 raft_server.go:166 Starting RaftServer with seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:07.687607 raft_server.go:82 Recovered TopologyId: 33f0e10a-37a8-427d-bf48-488243257aae
+mizan-stage-a-seaweedfs  | I1128 16:57:07.698091 raft_server.go:253 current cluster leader: 
+mizan-stage-a-seaweedfs  | I1128 16:57:07.698153 master_server.go:352 [seaweedfs:9333.19333]  - is the leader.
+mizan-stage-a-seaweedfs  | I1128 16:57:07.699979 master.go:323 Start Seaweed Master 30GB 4.55 a98c9e271 grpc server at seaweedfs:19333
+mizan-stage-a-seaweedfs  | I1128 16:57:07.700268 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-master-grpc-19333.sock
+mizan-stage-a-seaweedfs  | I1128 16:57:07.700363 master.go:344 bootstrap check in 1.617967525s (peer index 0 of 1)
+mizan-stage-a-seaweedfs  | I1128 16:57:07.702568 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:08.685010 filer.go:433 Initialized credential manager: filer_etc
+mizan-stage-a-seaweedfs  | W1128 16:57:08.687857 filer_server.go:303 skipping default store dir in /data/filerldb2
+mizan-stage-a-seaweedfs  | I1128 16:57:08.688376 filer_server.go:309 max_file_name_length 255
+mizan-stage-a-seaweedfs  | I1128 16:57:08.704423 masterclient.go:794 .master masterClient reconnection attempt #1
+mizan-stage-a-seaweedfs  | I1128 16:57:08.711886 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:08.730560 leveldb2_store.go:95 filer store leveldb2 dir: /data/filerldb2
+mizan-stage-a-seaweedfs  | I1128 16:57:08.730684 file_util.go:29 Folder /data/filerldb2 Permission: -rwxr-xr-x
+mizan-stage-a-seaweedfs  | I1128 16:57:08.967150 filer.go:449 existing filer.store.id = 879593047
+mizan-stage-a-seaweedfs  | I1128 16:57:08.967326 filer_deletion_persist.go:826 recovered 1 pending deletions from ledger, applying in 30s
+mizan-stage-a-seaweedfs  | I1128 16:57:08.967380 configuration.go:29 configured filer store to leveldb2
+mizan-stage-a-seaweedfs  | I1128 16:57:08.967701 filer_server_tus_session.go:637 TUS session cleanup started with interval 1h0m0s
+mizan-stage-a-seaweedfs  | I1128 16:57:08.969430 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:57:08.969537 filer.go:283 seaweedfs:8888 aggregate from peers []
+mizan-stage-a-seaweedfs  | I1128 16:57:08.970465 filer_notification_webhooks.go:106 apply 0 webhook targets from /etc/seaweedfs/notification_webhooks.json
+mizan-stage-a-seaweedfs  | I1128 16:57:08.970467 meta_aggregator.go:542 loopSubscribeToOneFiler read seaweedfs:8888 start from 2026-11-28 16:56:08.969455925 +0000 UTC 1795884968969455925
+mizan-stage-a-seaweedfs  | I1128 16:57:08.970634 filer.go:517 Start Seaweed Filer 30GB 4.55 a98c9e271 at seaweedfs:8888
+mizan-stage-a-seaweedfs  | I1128 16:57:08.973011 meta_aggregator.go:558 subscribing remote seaweedfs:8888 meta change: connecting to peer filer seaweedfs:8888: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 172.19.0.2:18888: connect: connection refused"
+mizan-stage-a-seaweedfs  | W1128 16:57:08.973879 filer.go:551 IAM gRPC service on filer is UNAUTHENTICATED: anyone who can reach this port can create users and policies, and its OIDC provider and role RPCs are refused; set jwt.filer_signing.key in security.toml to require an admin Bearer token
+mizan-stage-a-seaweedfs  | I1128 16:57:08.974143 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-filer-grpc-18888.sock
+mizan-stage-a-seaweedfs  | I1128 16:57:08.974844 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:09.480615 disk.go:129 disk status: dir:"/data"  all:117515096064  used:113569488896  free:3945607168  percent_free:3.3575323  percent_used:96.64247
+mizan-stage-a-seaweedfs  | I1128 16:57:09.492595 volume_grpc_client_to_master.go:154 Volume server start with seed master nodes: [seaweedfs:9333]
+mizan-stage-a-seaweedfs  | I1128 16:57:09.493807 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:09.494845 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-volume-grpc-18080.sock
+mizan-stage-a-seaweedfs  | I1128 16:57:09.494921 volume.go:702 Start Seaweed volume server 30GB 4.55 a98c9e271 at seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:57:09.496388 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:09.497054 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:09.688252 s3.go:341 S3 read filer buckets dir: /buckets
+mizan-stage-a-seaweedfs  | I1128 16:57:09.688289 s3.go:342 S3 read filer maxMB: 4
+mizan-stage-a-seaweedfs  | I1128 16:57:09.688302 s3.go:344 S3 read master addresses for discovery: [seaweedfs:9333]
+mizan-stage-a-seaweedfs  | I1128 16:57:09.688334 s3.go:352 connected to filers [seaweedfs:8888]
+mizan-stage-a-seaweedfs  | I1128 16:57:09.688389 s3.go:374 Starting S3 API Server with standard IAM
+mizan-stage-a-seaweedfs  | I1128 16:57:09.688580 auth_credentials.go:337 S3 signature verification will try external host "127.0.0.1:18333" (from "http://127.0.0.1:18333") first
+mizan-stage-a-seaweedfs  | I1128 16:57:09.701284 filer_client.go:206 FilerClient: started filer discovery for group '' (refresh interval: 5m0s)
+mizan-stage-a-seaweedfs  | W1128 16:57:09.701442 s3_sse_s3.go:825 SSE-S3 KeyManager: neither s3.sse.kek.passphrase nor WEED_S3_SSE_KEK_PASSPHRASE is set; the KEK will be stored on the filer in plaintext. Set one to enable encrypted-at-rest KEK storage.
+mizan-stage-a-seaweedfs  | I1128 16:57:09.702649 s3_sse_s3.go:547 SSE-S3 KeyManager: No KEK configured. SSE-S3 encryption is disabled. Set s3.sse.kek or s3.sse.key in security.toml to enable it.
+mizan-stage-a-seaweedfs  | E1128 16:57:09.703953 s3api_server.go:440 Failed to load IAM configuration: no signing key found for STS service; please provide 'signingKey' in IAM config, configure 'jwt.filer_signing.key' in security.toml, or ensure SSE-S3 is initialized
+mizan-stage-a-seaweedfs  | I1128 16:57:09.704308 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:09.713393 masterclient.go:794 .master masterClient reconnection attempt #2
+mizan-stage-a-seaweedfs  | I1128 16:57:09.715350 filer_grpc_server_sub_meta.go:1852 + local listener s3@@ clientId 42999397 clientEpoch 2
+mizan-stage-a-seaweedfs  | I1128 16:57:09.715387 filer_grpc_server_sub_meta.go:1243  + s3@@ local subscribe /etc/ from {Time:2026-11-28 16:57:09.688429762 +0000 UTC Offset:-7 IsOffsetBased:false} clientId:42999397
+mizan-stage-a-seaweedfs  | I1128 16:57:09.717200 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:09.718501 grpc_client_server.go:170 gRPC also listening on Unix socket /tmp/seaweedfs-s3-grpc-18333.sock
+mizan-stage-a-seaweedfs  | I1128 16:57:09.718566 s3.go:593 Start Seaweed S3 API Server 30GB 4.55 a98c9e271 at http port 8333
+mizan-stage-a-seaweedfs  | I1128 16:57:09.976254 masterclient.go:794 .filer masterClient reconnection attempt #1
+mizan-stage-a-seaweedfs  | I1128 16:57:09.978591 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:10.499646 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:10.500994 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:10.502281 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:10.705408 masterclient.go:794 .s3 masterClient reconnection attempt #1
+mizan-stage-a-seaweedfs  | I1128 16:57:10.706149 meta_aggregator.go:542 loopSubscribeToOneFiler read seaweedfs:8888 start from 2026-11-28 16:56:08.969455925 +0000 UTC 1795884968969455925
+mizan-stage-a-seaweedfs  | I1128 16:57:10.707226 meta_aggregator.go:728 subscribing remote seaweedfs:8888 meta change: 2026-11-28 16:56:08.969455925 +0000 UTC, clientId:1092054317
+mizan-stage-a-seaweedfs  | I1128 16:57:10.707540 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:10.708533 filer_grpc_server_sub_meta.go:1852 + local listener filer:seaweedfs:8888.18888@@ clientId -1092054317 clientEpoch 1
+mizan-stage-a-seaweedfs  | I1128 16:57:10.708567 filer_grpc_server_sub_meta.go:1243  + filer:seaweedfs:8888.18888@@ local subscribe / from {Time:2026-11-28 16:56:08.969455925 +0000 UTC Offset:-7 IsOffsetBased:false} clientId:-1092054317
+mizan-stage-a-seaweedfs  | I1128 16:57:10.718384 masterclient.go:794 .master masterClient reconnection attempt #3
+mizan-stage-a-seaweedfs  | I1128 16:57:10.720922 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:10.980130 masterclient.go:794 .filer masterClient reconnection attempt #2
+mizan-stage-a-seaweedfs  | I1128 16:57:10.982208 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:11.504690 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:11.506333 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:11.507121 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:11.708054 masterclient.go:794 .s3 masterClient reconnection attempt #2
+mizan-stage-a-seaweedfs  | I1128 16:57:11.710247 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:11.722482 masterclient.go:794 .master masterClient reconnection attempt #4
+mizan-stage-a-seaweedfs  | I1128 16:57:11.725100 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:11.982723 masterclient.go:794 .filer masterClient reconnection attempt #3
+mizan-stage-a-seaweedfs  | I1128 16:57:11.985252 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:12.509339 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:12.510327 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:12.510964 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:12.711913 masterclient.go:794 .s3 masterClient reconnection attempt #3
+mizan-stage-a-seaweedfs  | I1128 16:57:12.714054 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:12.726126 masterclient.go:794 .master masterClient reconnection attempt #5
+mizan-stage-a-seaweedfs  | I1128 16:57:12.728323 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:12.986746 masterclient.go:794 .filer masterClient reconnection attempt #4
+mizan-stage-a-seaweedfs  | I1128 16:57:12.989270 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:13.512531 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:13.513701 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:13.514721 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:13.715265 masterclient.go:794 .s3 masterClient reconnection attempt #4
+mizan-stage-a-seaweedfs  | I1128 16:57:13.718227 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:13.729518 masterclient.go:794 .master masterClient reconnection attempt #6
+mizan-stage-a-seaweedfs  | I1128 16:57:13.732188 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:13.989943 masterclient.go:794 .filer masterClient reconnection attempt #5
+mizan-stage-a-seaweedfs  | I1128 16:57:13.992049 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:14.516431 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:14.517655 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:14.518768 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:14.719106 masterclient.go:794 .s3 masterClient reconnection attempt #5
+mizan-stage-a-seaweedfs  | I1128 16:57:14.721240 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:14.733588 masterclient.go:794 .master masterClient reconnection attempt #7
+mizan-stage-a-seaweedfs  | I1128 16:57:14.735885 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:14.992693 masterclient.go:794 .filer masterClient reconnection attempt #6
+mizan-stage-a-seaweedfs  | I1128 16:57:14.994542 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:15.521398 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:15.523027 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:15.524075 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:15.721804 masterclient.go:794 .s3 masterClient reconnection attempt #6
+mizan-stage-a-seaweedfs  | I1128 16:57:15.723761 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:15.736930 masterclient.go:794 .master masterClient reconnection attempt #8
+mizan-stage-a-seaweedfs  | I1128 16:57:15.738633 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:15.995582 masterclient.go:794 .filer masterClient reconnection attempt #7
+mizan-stage-a-seaweedfs  | I1128 16:57:15.998213 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:16.526692 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:16.527811 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:16.528745 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:16.724315 masterclient.go:794 .s3 masterClient reconnection attempt #7
+mizan-stage-a-seaweedfs  | I1128 16:57:16.726615 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:16.739950 masterclient.go:794 .master masterClient reconnection attempt #9
+mizan-stage-a-seaweedfs  | I1128 16:57:16.742182 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:16.999873 masterclient.go:794 .filer masterClient reconnection attempt #8
+mizan-stage-a-seaweedfs  | I1128 16:57:17.002018 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:17.530235 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:17.531124 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:17.531742 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:17.727608 masterclient.go:794 .s3 masterClient reconnection attempt #8
+mizan-stage-a-seaweedfs  | I1128 16:57:17.729873 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:17.743223 masterclient.go:794 .master masterClient reconnection attempt #10
+mizan-stage-a-seaweedfs  | I1128 16:57:17.745508 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:18.003389 masterclient.go:794 .filer masterClient reconnection attempt #9
+mizan-stage-a-seaweedfs  | I1128 16:57:18.005463 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:18.534032 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:18.535794 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:18.536674 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:18.731392 masterclient.go:794 .s3 masterClient reconnection attempt #9
+mizan-stage-a-seaweedfs  | I1128 16:57:18.733197 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:18.746281 masterclient.go:794 .master masterClient reconnection attempt #11
+mizan-stage-a-seaweedfs  | I1128 16:57:18.748605 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:19.005952 masterclient.go:794 .filer masterClient reconnection attempt #10
+mizan-stage-a-seaweedfs  | I1128 16:57:19.008332 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:19.538411 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:19.539541 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:19.540367 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:19.715550 filer_grpc_server_dlm.go:63 FILER LOCK: Error - name=s3.leader error=no lock server found
+mizan-stage-a-seaweedfs  | I1128 16:57:19.730710 masterclient.go:765 .s3 WaitUntilConnected still waiting for master connection (attempt 100)...
+mizan-stage-a-seaweedfs  | I1128 16:57:19.734327 masterclient.go:794 .s3 masterClient reconnection attempt #10
+mizan-stage-a-seaweedfs  | I1128 16:57:19.736671 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:19.750069 masterclient.go:794 .master masterClient reconnection attempt #12
+mizan-stage-a-seaweedfs  | I1128 16:57:19.752284 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:20.009107 masterclient.go:794 .filer masterClient reconnection attempt #11
+mizan-stage-a-seaweedfs  | I1128 16:57:20.010999 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:20.094234 masterclient.go:765 .filer WaitUntilConnected still waiting for master connection (attempt 100)...
+mizan-stage-a-seaweedfs  | I1128 16:57:20.542464 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:20.544010 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:20.544953 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:20.737843 masterclient.go:794 .s3 masterClient reconnection attempt #11
+mizan-stage-a-seaweedfs  | I1128 16:57:20.739793 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:20.753773 masterclient.go:794 .master masterClient reconnection attempt #13
+mizan-stage-a-seaweedfs  | I1128 16:57:20.756374 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:21.012235 masterclient.go:794 .filer masterClient reconnection attempt #12
+mizan-stage-a-seaweedfs  | I1128 16:57:21.014800 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:21.547082 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:21.548078 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:21.548638 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:21.740994 masterclient.go:794 .s3 masterClient reconnection attempt #12
+mizan-stage-a-seaweedfs  | I1128 16:57:21.743375 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:21.757516 masterclient.go:794 .master masterClient reconnection attempt #14
+mizan-stage-a-seaweedfs  | I1128 16:57:21.759993 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:22.015852 masterclient.go:794 .filer masterClient reconnection attempt #13
+mizan-stage-a-seaweedfs  | I1128 16:57:22.018292 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:22.550593 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:22.551946 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:22.553156 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:22.744242 masterclient.go:794 .s3 masterClient reconnection attempt #13
+mizan-stage-a-seaweedfs  | I1128 16:57:22.746248 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:22.761012 masterclient.go:794 .master masterClient reconnection attempt #15
+mizan-stage-a-seaweedfs  | I1128 16:57:22.763402 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:23.019590 masterclient.go:794 .filer masterClient reconnection attempt #14
+mizan-stage-a-seaweedfs  | I1128 16:57:23.021641 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:23.555684 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:23.557306 volume_grpc_client_to_master.go:219 heartbeat to seaweedfs:9333 error: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:23.558153 volume_grpc_client_to_master.go:51 volume server seaweedfs:8080: raft leader lookup: lookup raft leader from 1 master peer(s): master seaweedfs:9333 returned empty leader
+mizan-stage-a-seaweedfs  | I1128 16:57:23.746988 masterclient.go:794 .s3 masterClient reconnection attempt #14
+mizan-stage-a-seaweedfs  | I1128 16:57:23.749524 masterclient.go:408 .s3 masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:23.764526 masterclient.go:794 .master masterClient reconnection attempt #16
+mizan-stage-a-seaweedfs  | I1128 16:57:23.766530 masterclient.go:408 .master masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:24.023063 masterclient.go:794 .filer masterClient reconnection attempt #15
+mizan-stage-a-seaweedfs  | I1128 16:57:24.025113 masterclient.go:408 .filer masterClient failed to receive from seaweedfs:9333: rpc error: code = Unknown desc = raft.Server: Not current leader
+mizan-stage-a-seaweedfs  | I1128 16:57:24.170197 master_server.go:317 leader change event:  => seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.170272 master_server.go:320 [seaweedfs:9333.19333] seaweedfs:9333.19333 becomes leader.
+mizan-stage-a-seaweedfs  | I1128 16:57:24.560178 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.560951 node.go:559 topo adds child DefaultDataCenter
+mizan-stage-a-seaweedfs  | I1128 16:57:24.560988 node.go:559 topo:DefaultDataCenter adds child DefaultRack
+mizan-stage-a-seaweedfs  | I1128 16:57:24.561017 node.go:559 topo:DefaultDataCenter:DefaultRack adds child seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:57:24.561032 node.go:559 topo:DefaultDataCenter:DefaultRack:seaweedfs:8080 adds child 
+mizan-stage-a-seaweedfs  | I1128 16:57:24.561049 master_grpc_server.go:316 added volume server 0: seaweedfs:8080 (id=seaweedfs:8080, ip=seaweedfs:8080) [e9a6d6e9-8251-4a61-9286-7fdc59920a51]
+mizan-stage-a-seaweedfs  | I1128 16:57:24.561073 master_grpc_server.go:78 found new uuid:seaweedfs:8080 [e9a6d6e9-8251-4a61-9286-7fdc59920a51] , map[seaweedfs:8080:[e9a6d6e9-8251-4a61-9286-7fdc59920a51]]
+mizan-stage-a-seaweedfs  | I1128 16:57:24.750735 masterclient.go:794 .s3 masterClient reconnection attempt #15
+mizan-stage-a-seaweedfs  | I1128 16:57:24.752589 master_grpc_server.go:776 + client .s3@seaweedfs:18333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.753669 masterclient.go:468 + s3@seaweedfs:18333 noticed .s3 seaweedfs:18333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.767624 masterclient.go:794 .master masterClient reconnection attempt #17
+mizan-stage-a-seaweedfs  | I1128 16:57:24.769748 master_grpc_server.go:776 + client .master@seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.770088 masterclient.go:468 + s3@seaweedfs:18333 noticed .master seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.770320 masterclient.go:468 + master@seaweedfs:9333 noticed .master seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:57:24.823385 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:57:25.025795 masterclient.go:794 .filer masterClient reconnection attempt #16
+mizan-stage-a-seaweedfs  | I1128 16:57:25.028111 master_grpc_server.go:776 + client .filer@seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:25.028650 masterclient.go:468 + master@seaweedfs:9333 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:25.028792 masterclient.go:468 + s3@seaweedfs:18333 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:25.028793 masterclient.go:468 + filer@seaweedfs:8888 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:25.028851 masterclient.go:468 + filer@seaweedfs:8888 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:57:26.028570 lock_ring_manager.go:158 LockRing: broadcasting ring update for group "" version 1795885046028464184: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:57:26.029130 masterclient.go:483 LockRing: filer@seaweedfs:8888 received ring update v1795885046028464184: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:57:26.029176 filer.go:305 LockRing: applying master ring update v1795885046028464184: [seaweedfs:8888]
+mizan-stage-a-seaweedfs  | I1128 16:57:26.029191 masterclient.go:483 LockRing: s3@seaweedfs:18333 received ring update v1795885046028464184: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:57:38.968061 filer_deletion_persist.go:841 re-queued 1 recovered pending deletions
+mizan-stage-a-seaweedfs  | I1128 16:57:39.397977 s3api_object_handlers_delete.go:226 DeleteObjectHandler mizan-stagea-datasets tenants/tenant-a/_readiness_probe_6630f57784d54893991041c975f4c503.txt
+mizan-stage-a-seaweedfs  | I1128 16:57:56.028743 lock_ring_manager.go:158 LockRing: broadcasting ring update for group "" version 1795885076028656609: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:57:56.029258 masterclient.go:483 LockRing: s3@seaweedfs:18333 received ring update v1795885076028656609: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:57:56.029298 masterclient.go:483 LockRing: filer@seaweedfs:8888 received ring update v1795885076028656609: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:57:56.029338 filer.go:305 LockRing: applying master ring update v1795885076028656609: [seaweedfs:8888]

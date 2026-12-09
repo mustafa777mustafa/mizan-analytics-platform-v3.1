@@ -1,0 +1,2 @@
+NAME                      CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O    PIDS
+mizan-stage-a-seaweedfs   22.62%    132.6MiB / 1.5GiB   8.63%     24.5kB / 13kB   0B / 152kB   8

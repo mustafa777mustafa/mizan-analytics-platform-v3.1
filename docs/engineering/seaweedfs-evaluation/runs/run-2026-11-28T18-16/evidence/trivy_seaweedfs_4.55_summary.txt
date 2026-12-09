@@ -1,0 +1,6 @@
+ArtifactName: chrislusf/seaweedfs@sha256:7ca46aeae2f223b37e5d91593c17ab37738eec6df6ab69b48a0487f7643342b9 ArtifactType: container_image
+OS: {'Family': 'alpine', 'Name': '3.24.4'}
+Results summary: [('chrislusf/seaweedfs@sha256:7ca46aeae2f223b37e5d91593c17ab37738eec6df6ab69b48a0487f7643342b9 (alpine 3.24.4)', 'alpine', 0, 0), ('usr/bin/weed', 'gobinary', 0, 0)]
+Severity counts: {}
+Secrets: []
+=== CRIT/HIGH/MED/LOW list ===

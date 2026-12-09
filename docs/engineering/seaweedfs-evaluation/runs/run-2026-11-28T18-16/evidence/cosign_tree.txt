@@ -1,0 +1,3 @@
+📦 Supply Chain Security Related artifacts for an image: docker.io/chrislusf/seaweedfs@sha256:7ca46aeae2f223b37e5d91593c17ab37738eec6df6ab69b48a0487f7643342b9
+└── 🔐 Signatures for an image tag: index.docker.io/chrislusf/seaweedfs:sha256-7ca46aeae2f223b37e5d91593c17ab37738eec6df6ab69b48a0487f7643342b9.sig
+   └── 🍒 sha256:d86ae5748bf0e55aa32e580d6e1ac05a41ed48f4daa175f4a0e6e038032e2eac

@@ -1,0 +1,131 @@
+Command exited with code 1.
+
+Command output:
+mizan-stage-a-seaweedfs  | I1128 16:48:40.026507 masterclient.go:794 .master masterClient reconnection attempt #12
+mizan-stage-a-seaweedfs  | I1128 16:48:40.028303 master_grpc_server.go:776 + client .master@seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:48:40.028575 masterclient.go:468 + s3@seaweedfs:18333 noticed .master seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:48:40.028602 masterclient.go:547 updateVidMap ignore short heartbeat: volume_location:{leader:"seaweedfs:9333.19333"}
+mizan-stage-a-seaweedfs  | I1128 16:48:40.028708 masterclient.go:468 + master@seaweedfs:9333 noticed .master seaweedfs:9333.19333
+mizan-stage-a-seaweedfs  | I1128 16:48:40.054825 master_client.go:27 the cluster has 0 filers
+mizan-stage-a-seaweedfs  | I1128 16:48:40.266447 masterclient.go:794 .filer masterClient reconnection attempt #11
+mizan-stage-a-seaweedfs  | I1128 16:48:40.267961 master_grpc_server.go:776 + client .filer@seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:48:40.268354 masterclient.go:547 updateVidMap ignore short heartbeat: volume_location:{leader:"seaweedfs:9333.19333"}
+mizan-stage-a-seaweedfs  | I1128 16:48:40.268466 masterclient.go:468 + filer@seaweedfs:8888 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:48:40.268474 masterclient.go:468 + s3@seaweedfs:18333 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:48:40.268513 masterclient.go:468 + filer@seaweedfs:8888 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:48:40.268393 masterclient.go:468 + master@seaweedfs:9333 noticed .filer seaweedfs:8888.18888
+mizan-stage-a-seaweedfs  | I1128 16:48:40.399229 master_grpc_server_volume.go:286 lookup volume warming up: topology is still loading (1 of 1 not found)
+mizan-stage-a-seaweedfs  | I1128 16:48:40.830345 volume_grpc_client_to_master.go:286 Heartbeat to: seaweedfs:9333
+mizan-stage-a-seaweedfs  | I1128 16:48:40.830942 node.go:559 topo adds child DefaultDataCenter
+mizan-stage-a-seaweedfs  | I1128 16:48:40.831021 node.go:559 topo:DefaultDataCenter adds child DefaultRack
+mizan-stage-a-seaweedfs  | I1128 16:48:40.831051 node.go:559 topo:DefaultDataCenter:DefaultRack adds child seaweedfs:8080
+mizan-stage-a-seaweedfs  | I1128 16:48:40.831073 node.go:559 topo:DefaultDataCenter:DefaultRack:seaweedfs:8080 adds child 
+mizan-stage-a-seaweedfs  | I1128 16:48:40.831094 master_grpc_server.go:316 added volume server 0: seaweedfs:8080 (id=seaweedfs:8080, ip=seaweedfs:8080) [e9a6d6e9-8251-4a61-9286-7fdc59920a51]
+mizan-stage-a-seaweedfs  | I1128 16:48:40.831125 master_grpc_server.go:78 found new uuid:seaweedfs:8080 [e9a6d6e9-8251-4a61-9286-7fdc59920a51] , map[seaweedfs:8080:[e9a6d6e9-8251-4a61-9286-7fdc59920a51]]
+mizan-stage-a-seaweedfs  | I1128 16:48:41.268957 lock_ring_manager.go:158 LockRing: broadcasting ring update for group "" version 1795884521268787192: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:48:41.269575 masterclient.go:483 LockRing: s3@seaweedfs:18333 received ring update v1795884521268787192: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:48:41.269646 masterclient.go:483 LockRing: filer@seaweedfs:8888 received ring update v1795884521268787192: [seaweedfs:8888.18888]
+mizan-stage-a-seaweedfs  | I1128 16:48:41.269681 filer.go:305 LockRing: applying master ring update v1795884521268787192: [seaweedfs:8888]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/mizan-stage-a-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/mizan-stage-a-seaweedfs-20261128
+plugins: anyio-4.16.0
+collecting ... collecting 14 items                                                            collected 14 items                                                             
+
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st01_health_probes_and_host_port_isolation PASSED [  7%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st01_anonymous_fail_closed_and_nonadmin_bucket_creation_denied PASSED [ 14%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st01_cors_preflight_behavior_allowed_vs_disallowed_origin PASSED [ 21%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st02_presigned_put_upload_and_metadata_integrity PASSED [ 28%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st02_presigned_put_tamper_and_signed_content_type_enforcement PASSED [ 35%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st03_presigned_get_download_headers_range_and_expiry PASSED [ 42%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st04_immutable_key_lineage_bucket_versioning_and_path_traversal FAILED [ 50%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st05_delete_batch_delete_and_idempotent_outbox_retry PASSED [ 57%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st06_cross_tenant_s3_iam_isolation PASSED [ 64%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st07_soft_archive_and_outbox_purge_s3_contract PASSED [ 71%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st08_readonly_viewer_and_nodelete_uploader_and_iam_readonly FAILED [ 78%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st09_multipart_upload_complete_and_abort PASSED [ 85%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st10_container_restart_persistence_and_deleted_stays_deleted PASSED [ 92%]
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st11_dual_endpoints_and_runtime_operational_posture FAILED [100%]
+
+=================================== FAILURES ===================================
+_____ test_st04_immutable_key_lineage_bucket_versioning_and_path_traversal _____
+/tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py:411: in test_st04_immutable_key_lineage_bucket_versioning_and_path_traversal
+    svc.get_object(Bucket=BUCKET_DATASETS, Key=overwrite_key, VersionId=vid1)["Body"].read()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/botocore/client.py:606: in _api_call
+    return self._make_api_call(operation_name, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/botocore/context.py:123: in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/botocore/client.py:1094: in _make_api_call
+    raise error_class(parsed_response, operation_name)
+E   botocore.errorfactory.AccessDenied: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied.
+_______ test_st08_readonly_viewer_and_nodelete_uploader_and_iam_readonly _______
+/tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py:615: in test_st08_readonly_viewer_and_nodelete_uploader_and_iam_readonly
+    with pytest.raises(ClientError) as exc_info:
+E   Failed: DID NOT RAISE ClientError
+___________ test_st11_dual_endpoints_and_runtime_operational_posture ___________
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_transports/default.py:101: in map_httpcore_exceptions
+    yield
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_transports/default.py:250: in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py:256: in handle_request
+    raise exc from None
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py:236: in handle_request
+    response = connection.handle_request(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/connection.py:103: in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/http11.py:136: in handle_request
+    raise exc
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/http11.py:106: in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/http11.py:177: in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_sync/http11.py:217: in _receive_event
+    data = self._network_stream.read(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_backends/sync.py:126: in read
+    with map_exceptions(exc_map):
+/usr/lib/python3.12/contextlib.py:158: in __exit__
+    self.gen.throw(value)
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpcore/_exceptions.py:14: in map_exceptions
+    raise to_exc(exc) from exc
+E   httpcore.ReadTimeout: timed out
+
+The above exception was the direct cause of the following exception:
+/tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py:809: in test_st11_dual_endpoints_and_runtime_operational_posture
+    put_resp = httpx.put(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_api.py:345: in put
+    return request(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_api.py:109: in request
+    return client.request(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_client.py:825: in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_client.py:914: in send
+    response = self._send_handling_auth(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_client.py:942: in _send_handling_auth
+    response = self._send_handling_redirects(
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_client.py:979: in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_client.py:1014: in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_transports/default.py:249: in handle_request
+    with map_httpcore_exceptions():
+/usr/lib/python3.12/contextlib.py:158: in __exit__
+    self.gen.throw(value)
+/tmp/mizan-stage-a-venv/lib/python3.12/site-packages/httpx/_transports/default.py:118: in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+E   httpx.ReadTimeout: timed out
+=========================== short test summary info ============================
+FAILED ../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st04_immutable_key_lineage_bucket_versioning_and_path_traversal - botocore.errorfactory.AccessDenied: An error occurred (AccessDenied) when calling the GetObject operation: Access Denied.
+FAILED ../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st08_readonly_viewer_and_nodelete_uploader_and_iam_readonly - Failed: DID NOT RAISE ClientError
+FAILED ../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st11_dual_endpoints_and_runtime_operational_posture - httpx.ReadTimeout: timed out
+======================== 3 failed, 11 passed in 36.35s =========================

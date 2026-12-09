@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/mizan-stage-a-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/mizan-stage-a-seaweedfs-20261128
+plugins: anyio-4.16.0
+collecting ... collected 14 items
+
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st01_health_probes_and_host_port_isolation PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st01_anonymous_fail_closed_and_nonadmin_bucket_creation_denied PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st01_cors_preflight_behavior_allowed_vs_disallowed_origin PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st02_presigned_put_upload_and_metadata_integrity PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st02_presigned_put_tamper_and_signed_content_type_enforcement PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st03_presigned_get_download_headers_range_and_expiry PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st04_immutable_key_lineage_bucket_versioning_and_path_traversal PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st05_delete_batch_delete_and_idempotent_outbox_retry PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st06_cross_tenant_s3_iam_isolation PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st07_soft_archive_and_outbox_purge_s3_contract PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st08_readonly_viewer_and_nodelete_uploader_and_iam_readonly PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st09_multipart_upload_complete_and_abort PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st10_container_restart_persistence_and_deleted_stays_deleted [ST-10] post_restart healthz=2.97s write_ready=32.24s
+PASSED
+../../../../../tmp/mizan-stage-a-seaweedfs-20261128/test_stage_a_seaweedfs.py::test_st11_dual_endpoints_and_runtime_operational_posture PASSED
+
+============================= 14 passed in 57.26s ==============================
