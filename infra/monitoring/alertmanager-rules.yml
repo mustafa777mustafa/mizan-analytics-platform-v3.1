@@ -1,0 +1,20 @@
+groups:
+  - name: mizan-analytics-alerts
+    rules:
+      - alert: MizanPreprocessingBlockedSpike
+        expr: increase(mizan_preprocessing_operations_total{status="blocked"}[5m]) > 10
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High number of blocked preprocessing operations"
+          description: "More than 10 preprocessing operations were blocked by policy or validation in 5 minutes."
+
+      - alert: MizanWorkflowStageFailures
+        expr: increase(mizan_workflow_stage_transitions_total{status="failed"}[5m]) > 3
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Workflow stage failures detected"
+          description: "Workflow stage transitions entered failed state multiple times in 5 minutes."

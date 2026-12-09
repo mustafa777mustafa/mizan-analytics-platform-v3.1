@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mizan.local/contracts/execution_proposal.schema.json",
+  "title": "ExecutionProposal",
+  "description": "Mandatory approval-gated contract for any agent or natural-language data operation.",
+  "type": "object",
+  "required": [
+    "proposal_id",
+    "tenant_id",
+    "project_id",
+    "dataset_version_id",
+    "agent_role",
+    "operation_kind",
+    "mutates_data",
+    "approval_status",
+    "summary_ar",
+    "summary_en",
+    "validation_rules",
+    "expected_changes"
+  ],
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tenant_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_version_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "agent_role": {
+      "type": "string",
+      "enum": [
+        "orchestrator",
+        "research",
+        "data_understanding",
+        "data_quality",
+        "data_cleaning",
+        "feature_engineering",
+        "eda",
+        "kpi_metrics",
+        "visualization",
+        "insights",
+        "reporting"
+      ]
+    },
+    "operation_kind": {
+      "type": "string",
+      "enum": [
+        "read_only_analysis",
+        "data_mutation",
+        "schema_mutation",
+        "artifact_export"
+      ]
+    },
+    "mutates_data": {
+      "type": "boolean"
+    },
+    "approval_status": {
+      "type": "string",
+      "enum": [
+        "pending_approval",
+        "approved",
+        "rejected",
+        "clarification_required"
+      ]
+    },
+    "summary_ar": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "python_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "validation_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expected_changes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

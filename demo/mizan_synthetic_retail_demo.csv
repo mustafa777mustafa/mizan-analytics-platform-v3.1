@@ -1,0 +1,25 @@
+order_id,order_date,product,category,region,customer_segment,quantity,sales_revenue,cost,profit
+SYNTH-001,2026-01-05,Mizan Core License,Analytics Suite,Riyadh,Enterprise,4,12000.00,4800.00,7200.00
+SYNTH-002,2026-01-12,Edge Telemetry Kit,Cloud Sensors,Jeddah,SMB,10,4500.00,2700.00,1800.00
+SYNTH-003,2026-01-19,Governance Workshop,Advisory Pack,Dammam,Public Sector,2,6400.00,2200.00,4200.00
+SYNTH-004,2026-01-26,Mizan Pro Addon,Analytics Suite,Riyadh,SMB,6,5400.00,1800.00,3600.00
+SYNTH-005,2026-02-02,Edge Telemetry Kit,Cloud Sensors,Riyadh,Enterprise,18,8100.00,4860.00,3240.00
+SYNTH-006,2026-02-09,Mizan Core License,Analytics Suite,Jeddah,Enterprise,5,15000.00,6000.00,9000.00
+SYNTH-007,2026-02-16,BI Migration Sprint,Advisory Pack,Cairo,SMB,3,5100.00,2100.00,3000.00
+SYNTH-008,2026-02-23,Smart Gateway V2,Cloud Sensors,Dammam,Enterprise,12,7200.00,4200.00,3000.00
+SYNTH-009,2026-03-02,Mizan Core License,Analytics Suite,Cairo,Public Sector,4,12000.00,4800.00,7200.00
+SYNTH-010,2026-03-09,Mizan Pro Addon,Analytics Suite,Dammam,SMB,8,7200.00,2400.00,4800.00
+SYNTH-011,2026-03-16,Edge Telemetry Kit,Cloud Sensors,Jeddah,Public Sector,14,6300.00,3780.00,2520.00
+SYNTH-012,2026-03-23,Governance Workshop,Advisory Pack,Riyadh,Enterprise,3,9600.00,3300.00,6300.00
+SYNTH-013,2026-04-06,Mizan Core License,Analytics Suite,Riyadh,Enterprise,6,18000.00,7200.00,10800.00
+SYNTH-014,2026-04-13,Smart Gateway V2,Cloud Sensors,Cairo,SMB,9,5400.00,3150.00,2250.00
+SYNTH-015,2026-04-20,BI Migration Sprint,Advisory Pack,Jeddah,Enterprise,4,6800.00,2800.00,4000.00
+SYNTH-016,2026-04-27,Mizan Pro Addon,Analytics Suite,Riyadh,Public Sector,7,6300.00,2100.00,4200.00
+SYNTH-017,2026-05-04,Edge Telemetry Kit,Cloud Sensors,Dammam,SMB,15,6750.00,4050.00,2700.00
+SYNTH-018,2026-05-11,Mizan Core License,Analytics Suite,Jeddah,Enterprise,5,15000.00,6000.00,9000.00
+SYNTH-019,2026-05-18,Governance Workshop,Advisory Pack,Cairo,Public Sector,2,6400.00,2200.00,4200.00
+SYNTH-020,2026-05-25,Smart Gateway V2,Cloud Sensors,Riyadh,Enterprise,20,12000.00,7000.00,5000.00
+SYNTH-021,2026-06-01,Mizan Core License,Analytics Suite,Dammam,Enterprise,7,21000.00,8400.00,12600.00
+SYNTH-022,2026-06-08,Mizan Pro Addon,Analytics Suite,Cairo,SMB,10,9000.00,3000.00,6000.00
+SYNTH-023,2026-06-15,BI Migration Sprint,Advisory Pack,Riyadh,Enterprise,5,8500.00,3500.00,5000.00
+SYNTH-024,2026-06-22,Edge Telemetry Kit,Cloud Sensors,Cairo,Public Sector,16,7200.00,4320.00,2880.00
