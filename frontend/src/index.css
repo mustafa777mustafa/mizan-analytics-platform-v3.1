@@ -1,0 +1,435 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+/* Material 3 global layer. Everything here lives in @layer base, so any Tailwind utility a panel sets
+   explicitly still wins; native-element defaults only fill in where a panel set nothing. */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --md-sys-typescale-leading-scale: 1;
+}
+
+/* Arabic: no letter-spacing (it breaks joining) and a little more leading for tall Arabic glyphs. */
+html[lang="ar"] {
+  --md-sys-typescale-tracking-scale: 0;
+  --md-sys-typescale-leading-scale: 1.12;
+}
+
+@layer base {
+  html {
+    background-color: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: var(--md-ref-typeface-plain);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scrollbar-color: var(--md-sys-color-outline-variant) transparent;
+  }
+
+  html[lang="ar"] body {
+    font-family: var(--md-ref-typeface-brand-ar);
+  }
+
+  body {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    letter-spacing: calc(0.25px * var(--md-sys-typescale-tracking-scale));
+  }
+
+  /* Headings follow the M3 scale by default; panels that set text-* utilities keep their own size. */
+  h1 {
+    font-family: var(--md-ref-typeface-brand);
+    font-size: 1.75rem;
+    line-height: calc(2.25rem * var(--md-sys-typescale-leading-scale));
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  h2 {
+    font-family: var(--md-ref-typeface-brand);
+    font-size: 1.375rem;
+    line-height: calc(1.75rem * var(--md-sys-typescale-leading-scale));
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  h3 {
+    font-family: var(--md-ref-typeface-brand);
+    font-size: 1rem;
+    line-height: calc(1.5rem * var(--md-sys-typescale-leading-scale));
+    font-weight: 500;
+    letter-spacing: calc(0.15px * var(--md-sys-typescale-tracking-scale));
+  }
+  h4,
+  h5,
+  h6 {
+    font-weight: 500;
+  }
+
+  ::selection {
+    background-color: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+
+  button,
+  a,
+  [role="button"],
+  [role="tab"],
+  summary {
+    cursor: pointer;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  /* M3 focus indicator: a solid ring, offset from the component. */
+  :focus-visible {
+    outline: 3px solid var(--md-sys-color-secondary);
+    outline-offset: 2px;
+  }
+
+  /* ---- Native form controls: M3 outlined text field look (only where a panel set no border/bg) ---- */
+  :is(
+      input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"], [type="color"], [type="hidden"]),
+      select,
+      textarea
+    ):not([class*="border"]) {
+    border: 1px solid var(--md-sys-color-outline);
+    border-radius: var(--md-sys-shape-extra-small);
+  }
+  :is(input, select, textarea):not([class*="bg-"]) {
+    background-color: transparent;
+  }
+  :is(input, select, textarea) {
+    color: var(--md-sys-color-on-surface);
+    caret-color: var(--md-sys-color-primary);
+    transition:
+      border-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+      box-shadow var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+  }
+  :is(input, select, textarea):hover:not(:disabled, :focus) {
+    border-color: var(--md-sys-color-on-surface);
+  }
+  :is(input, select, textarea):focus-visible,
+  :is(input, select, textarea):focus {
+    border-color: var(--md-sys-color-primary);
+    box-shadow: inset 0 0 0 1px var(--md-sys-color-primary);
+    outline: none;
+  }
+  :is(input, select, textarea):disabled {
+    opacity: var(--md-sys-state-disabled-content);
+    cursor: not-allowed;
+  }
+  :is(input, select, textarea)[aria-invalid="true"] {
+    border-color: var(--md-sys-color-error);
+  }
+  ::placeholder {
+    color: var(--md-sys-color-on-surface-variant);
+    opacity: 0.8;
+  }
+  input[type="checkbox"],
+  input[type="radio"],
+  input[type="range"],
+  progress {
+    accent-color: var(--md-sys-color-primary);
+  }
+  select option {
+    background-color: var(--md-sys-color-surface-container);
+    color: var(--md-sys-color-on-surface);
+  }
+
+  /* ---- Tables: M3 data table ---- */
+  table {
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+  thead th:not([class*="bg-"]) {
+    background-color: var(--md-sys-color-surface-container);
+  }
+  th {
+    color: var(--md-sys-color-on-surface-variant);
+    font-weight: 500;
+    text-align: start;
+  }
+  :is(th, td):not([class*="border"]) {
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+  tbody tr {
+    transition: background-color var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard);
+  }
+  tbody tr:not([class*="bg-"]):hover {
+    background-color: color-mix(in srgb, var(--md-sys-color-on-surface) 8%, transparent);
+  }
+
+  hr {
+    border-color: var(--md-sys-color-outline-variant);
+  }
+
+  /* ---- Scrollbars ---- */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-full);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--md-sys-color-outline);
+  }
+
+  .tabular-figures {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ---- M3 type scale utilities: md-display-large ... md-label-small (work with Tailwind variants) ---- */
+@utility md-display-large {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 3.5625rem;
+  font-weight: 400;
+  line-height: calc(4rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(-0.25px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-display-medium {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 2.8125rem;
+  font-weight: 400;
+  line-height: calc(3.25rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-display-small {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: calc(2.75rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-headline-large {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: calc(2.5rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-headline-medium {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: calc(2.25rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-headline-small {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: calc(2rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-title-large {
+  font-family: var(--md-ref-typeface-brand);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: calc(1.75rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-title-medium {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: calc(1.5rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.15px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-title-small {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: calc(1.25rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.1px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-body-large {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: calc(1.5rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.5px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-body-medium {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: calc(1.25rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.25px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-body-small {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: calc(1rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.4px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-label-large {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: calc(1.25rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.1px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-label-medium {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: calc(1rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.5px * var(--md-sys-typescale-tracking-scale));
+}
+
+@utility md-label-small {
+  font-family: var(--md-ref-typeface-plain);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: calc(1rem * var(--md-sys-typescale-leading-scale));
+  letter-spacing: calc(0.5px * var(--md-sys-typescale-tracking-scale));
+}
+
+/* ---- Elevation utilities ---- */
+@utility md-elevation-0 {
+  box-shadow: var(--md-sys-elevation-level0);
+}
+@utility md-elevation-1 {
+  box-shadow: var(--md-sys-elevation-level1);
+}
+@utility md-elevation-2 {
+  box-shadow: var(--md-sys-elevation-level2);
+}
+@utility md-elevation-3 {
+  box-shadow: var(--md-sys-elevation-level3);
+}
+@utility md-elevation-4 {
+  box-shadow: var(--md-sys-elevation-level4);
+}
+@utility md-elevation-5 {
+  box-shadow: var(--md-sys-elevation-level5);
+}
+
+@layer components {
+  .wordmark {
+    font-family: var(--md-ref-typeface-brand);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  /* State layer: an overlay in the content colour (currentColor) at the M3 opacities. */
+  .md-state-layer {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .md-state-layer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: currentColor;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard);
+  }
+  .md-state-layer:hover:not(:disabled, [aria-disabled="true"])::before {
+    opacity: var(--md-sys-state-hover);
+  }
+  .md-state-layer:focus-visible::before {
+    opacity: var(--md-sys-state-focus);
+  }
+  .md-state-layer:active:not(:disabled, [aria-disabled="true"])::before {
+    opacity: var(--md-sys-state-pressed);
+  }
+  /* Pressed feedback: a soft radial bloom from the centre (CSS-only ripple). */
+  .md-state-layer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: radial-gradient(circle at center, currentColor 0%, transparent 70%);
+    opacity: 0;
+    transform: scale(0.2);
+    pointer-events: none;
+  }
+  .md-state-layer:active:not(:disabled, [aria-disabled="true"])::after {
+    animation: md-ripple var(--md-sys-motion-duration-medium2) var(--md-sys-motion-easing-standard-decelerate);
+  }
+
+  /* Kept for existing panels. */
+  .interactive-press {
+    transition:
+      background-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+      border-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+      color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+      box-shadow var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+      transform var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+  }
+  .interactive-press:active:not(:disabled) {
+    transform: scale(var(--button-press-scale));
+  }
+
+  .md-enter {
+    animation: md-fade-up var(--md-sys-motion-duration-medium2) var(--md-sys-motion-easing-emphasized-decelerate);
+  }
+}
+
+@keyframes md-ripple {
+  0% {
+    opacity: 0.16;
+    transform: scale(0.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+}
+
+@keyframes md-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-press,
+  .md-state-layer::before,
+  :is(input, select, textarea),
+  tbody tr {
+    transition: none;
+  }
+  .interactive-press:active:not(:disabled) {
+    transform: none;
+  }
+  .md-state-layer:active::after,
+  .md-enter {
+    animation: none;
+  }
+}
