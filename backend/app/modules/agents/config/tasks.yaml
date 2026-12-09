@@ -1,0 +1,49 @@
+analyze_dataset:
+  description_en: "Analyze the verified PII-masked ExploratoryContext for dataset '{dataset_name}' and answer: {question}"
+  description_ar: "تحليل السياق الاستكشافي المحجوب الهوية لمجموعة البيانات '{dataset_name}' والإجابة عن: {question}"
+  expected_output: "Bilingual executive insights referencing only verified numbers from ExploratoryContext within 5% tolerance."
+
+propose_mutation:
+  description_en: "Generate an approval-gated ExecutionProposal with AST-safe pandas transform code for dataset '{dataset_name}'."
+  description_ar: "توليد مقترح تنفيذ خاضع للموافقة يحتوي على شيفرة بايثون آمنة لمجموعة البيانات '{dataset_name}'."
+  expected_output: "Structured ExecutionProposal JSON validated against execution_proposal.schema.json."
+
+# --- Five-stage CrewAI analysis pipeline (crew_pipeline.py) -------------------------------
+# Each stage receives the verified, PII-masked facts computed by Pandas plus the outputs of
+# the stages before it. Agents interpret numbers; they never calculate or change them.
+crew_data_quality:
+  agent: data_quality
+  description_en: >-
+    Audit the data quality of dataset '{dataset_name}' using ONLY the verified facts:
+    nulls, duplicate rows, IQR outliers, and PII columns. State which issues matter for
+    the question: {question}
+  expected_output: 'JSON: {{"findings": [string], "risks": [string]}}'
+
+crew_data_analyst:
+  agent: eda
+  description_en: >-
+    Interpret the distributions, ranges, and correlations of dataset '{dataset_name}'
+    relevant to the question: {question}. Account for the data quality findings.
+  expected_output: 'JSON: {{"findings": [string]}}'
+
+crew_business_intelligence:
+  agent: kpi_metrics
+  description_en: >-
+    Select the KPIs from the verified KPI candidates that best answer the question:
+    {question}. Explain each with its exact verified value.
+  expected_output: 'JSON: {{"findings": [string], "kpis": [string]}}'
+
+crew_insight_generation:
+  agent: insights
+  description_en: >-
+    Combine the previous stages into business insights and concrete recommendations for
+    the question: {question}. Use business memory notes when relevant.
+  expected_output: 'JSON: {{"insights": [string], "recommendations": [string]}}'
+
+crew_report_generation:
+  agent: reporting
+  description_en: >-
+    Write the executive summary for dataset '{dataset_name}' in Arabic and in English,
+    answering: {question}. Reuse only the verified numbers and the prior stage outputs.
+  expected_output: >-
+    JSON: {{"summary_ar": string, "summary_en": string, "warnings": [string]}}
