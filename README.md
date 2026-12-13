@@ -1,4 +1,4 @@
-# Mizan Analytics v3.1 — AI Multi-Agent Data Analysis Platform (ميزان للتحليل)
+# Mizan Analytics v3.1 — AI Multi-Agent Data Analysis Platform (ميزان )
 
 Enterprise-grade, bilingual (Arabic RTL default / English LTR), multi-tenant SaaS platform for governed dataset ingestion, sequential data preparation, deterministic analytics, multi-agent workflow orchestration, Market Intelligence, KPI/chart asset composition, interactive dashboards, executive reporting, and an independent `/platform-admin` control center.
 
