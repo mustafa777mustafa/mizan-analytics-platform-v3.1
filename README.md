@@ -59,6 +59,7 @@ mizan-analytics-platform-v3.1/
 ├── docs/
 │   ├── adr/                        # Architecture Decision Records
 │   ├── architecture/               # DB design, ERD, Tenant Isolation, Audit specs
+│   ├── depi_infographic/           # DEPI Round 4 verified profile, infographic copy, Mermaid arch & audit matrix
 │   ├── engineering/                # Phase verification & security audit reports
 │   ├── presentation/final/         # Final 20-slide DEPI PPTX, PDF, speaker notes & live screenshots
 │   ├── project-reference/          # Comprehensive system & API reference docs
@@ -132,11 +133,29 @@ Implemented in `backend/app/modules/agents/routing/`:
 
 ---
 
-## 9. Docker Deployment
+## 9. Platform Screenshots & Architecture Visuals
 
-Start the complete stack (`postgres:16-alpine`, `minio/minio`, FastAPI `backend`, Vite `frontend`):
+| Public Landing Page (Material 3) | Protected Analytics Workspace |
+| :---: | :---: |
+| ![Mizan Landing Page](./docs/presentation/final/assets/01_landing_page.png) | ![Mizan Workspace](./docs/presentation/final/assets/04_workspace_home.png) |
+
+| Interactive Dashboards & Filters | Independent Admin Center (`/platform-admin`) |
+| :---: | :---: |
+| ![Mizan Dashboards](./docs/presentation/final/assets/06_dashboards_view.png) | ![Mizan Admin Center](./docs/presentation/final/assets/08_admin_center.png) |
+
+| Verified System Architecture | PostgreSQL 16 ER Diagram |
+| :---: | :---: |
+| ![System Architecture](./docs/presentation/final/assets/arch_diagram.png) | ![Database ER Diagram](./docs/presentation/final/assets/er_diagram.png) |
+
+---
+
+## 10. Docker Deployment
+
+Clone the repository and start the complete stack (`postgres:16-alpine`, `minio/minio`, FastAPI `backend`, Vite `frontend`):
 
 ```bash
+git clone https://github.com/mustafa777mustafa/mizan-analytics-platform-v3.1.git
+cd mizan-analytics-platform-v3.1
 cp .env.example .env
 # Edit .env with strong local/deployment secrets and optional GROQ_API_KEYS
 docker compose config
@@ -151,7 +170,7 @@ Services exposed on `127.0.0.1`:
 
 ---
 
-## 10. Environment Variables (Placeholders Only)
+## 11. Environment Variables (Placeholders Only)
 
 Copy `.env.example` to `.env` before running locally or via Docker. Never commit `.env` or real secrets.
 
@@ -181,7 +200,7 @@ Copy `.env.example` to `.env` before running locally or via Docker. Never commit
 
 ---
 
-## 11. Local Installation & Startup
+## 12. Local Installation & Startup
 
 ### Backend (FastAPI on `:8000`)
 
@@ -224,7 +243,7 @@ Copy-Item ..\.env.example ..\.env
 
 ---
 
-## 12. Testing & Validation Instructions
+## 13. Testing & Validation Instructions
 
 ```bash
 # Backend linting & full test suite (PostgreSQL 16 required for RLS/persistence tests)
@@ -247,6 +266,8 @@ docker compose config
 
 ## Additional Documentation
 
+- [DEPI Round 4 Project Profile & Infographic Package](./docs/depi_infographic/MIZAN_AI_DEPI_PROJECT_PROFILE.md) ([Infographic Copy](./docs/depi_infographic/MIZAN_AI_DEPI_INFOGRAPHIC_CONTENT.md) · [Verification Matrix](./docs/depi_infographic/MIZAN_AI_VERIFICATION_MATRIX.md) · [Mermaid Architecture](./docs/depi_infographic/MIZAN_AI_ARCHITECTURE.mmd))
+- [DEPI Round 4 Final Presentation (20 Slides)](./docs/presentation/final/MIZAN_AI_FINAL_PRESENTATION.pdf) ([Speaker Notes](./docs/presentation/final/MIZAN_AI_SPEAKER_NOTES.md) · [Changelog](./docs/presentation/final/MIZAN_AI_PRESENTATION_CHANGELOG.md))
 - [Architecture Overview](./ARCHITECTURE_OVERVIEW.md) & [Development Guide](./DEVELOPMENT.md)
 - [Domain Glossary](./GLOSSARY.md) & [Run Commands](./RUN_COMMANDS.md)
 - [Architecture Decision Records](./docs/adr/) & [System Architecture Specs](./docs/architecture/)

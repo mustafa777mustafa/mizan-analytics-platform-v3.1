@@ -1,0 +1,42 @@
+flowchart LR
+    subgraph Client["Client Layer (Bilingual AR RTL / EN LTR)"]
+        U["Users: Owner / Analyst / Viewer / Platform Admin"]
+        FE["React 19 + TypeScript 5.7 SPA\nVite 6 · Tailwind CSS 4 · Material 3\nWorkspaceShell & /platform-admin"]
+        U --> FE
+    end
+
+    subgraph API["FastAPI 0.165 Modular Monolith (17 Domain Modules)"]
+        GW["Middleware & Auth\nArgon2id · HttpOnly Cookies · CSRF\nRate Limiter · Tenant GUC Context"]
+        WF["12-Stage Workflow Engine\nFULL AUTO / AI-GUIDED / MANUAL\nApproval Gateway & Checkpoints"]
+        DET["Deterministic Analytics Engine\nPandas 3.1 · NumPy 2.5 · Plotly 7.2\nEDA · 7-Stage Prep · KPIs · AST Sandbox"]
+        AI["AI Orchestration & Guardrails\n17 Typed Agents · 5-Agent CrewAI Pipeline\nPII Masking · 5% Numeric Grounding\nCentralized Policy Guardrail"]
+        RTR["Hybrid AI Router\nLiteLLM Router + GroqKeyManager\nCapability Match · 60s Cooldown · 500k Budget"]
+        FE -->|"HTTPS / JSON + CSRF"| GW
+        GW --> WF
+        WF --> DET
+        WF --> AI
+        AI --> RTR
+    end
+
+    subgraph External["External LLM Provider"]
+        GROQ["Groq Cloud API\nllama-3.3-70b-versatile (Primary)\nllama-3.1-8b-instant (Fallback)"]
+        RN["Deterministic RuleNarrator\n(Offline / Ungrounded Fallback)"]
+        RTR -->|"Multi-Key Fallback"| GROQ
+        RTR -.->|"Fallback"| RN
+    end
+
+    subgraph Persistence["Data, Storage & Governance"]
+        PG[("PostgreSQL 16 (mizan_app)\nFORCE ROW LEVEL SECURITY\n19 Alembic Migrations\nSECURITY DEFINER Admin Queries\nAppend-Only audit_records")]
+        OBJ[("Object Storage\nLocal Signed / MinIO S3\nSHA-256 Verified Datasets")]
+        GW --> PG
+        DET --> PG
+        DET --> OBJ
+        WF --> PG
+    end
+
+    subgraph Outputs["Verified Outputs"]
+        OUT["Versioned Dashboards · 10+ Chart Types\n12-Section Reports (MD/HTML/JSON/CSV)\nBusiness Memory · Admin Telemetry"]
+        DET --> OUT
+        AI --> OUT
+        OUT --> FE
+    end
